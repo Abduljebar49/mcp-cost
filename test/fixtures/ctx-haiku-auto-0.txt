@@ -1,0 +1,15 @@
+## Context Usage
+
+**Model:** claude-haiku-5-5  
+**Tokens:** 46.9k / 200k (23%)
+
+### Estimated usage by category
+
+| Category | Tokens | Percentage |
+|----------|--------|------------|
+| System prompt | 9.1k | 4.5% |
+| System tools | 33.4k | 16.7% |
+| Custom agents | 135 | 0.1% |
+| Skills | 2.2k | 1.1% |
+| Messages | 2.1k | 1.0% |
+| Free space | 153.1k | 76.6% |

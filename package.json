@@ -1,0 +1,1 @@
+{ "name": "mcp-cost", "version": "1.0.0", "description": "What your MCP servers cost on every Claude Code turn, with tool search on, off and auto, measured with Claude Code's own /context", "main": "mcp-cost.js", "bin": { "mcp-cost": "mcp-cost.js" }, "scripts": { "test": "node --test test/*.test.js" }, "license": "MIT" }

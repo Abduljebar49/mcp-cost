@@ -1,0 +1,37 @@
+## Context Usage
+
+**Model:** claude-haiku-5-5  
+**Tokens:** 28.7k / 200k (14%)
+
+### Estimated usage by category
+
+| Category | Tokens | Percentage |
+|----------|--------|------------|
+| System prompt | 9.1k | 4.5% |
+| System tools | 15.2k | 7.6% |
+| MCP tools (deferred) | 2.3k | 1.2% |
+| System tools (deferred) | 14.2k | 7.1% |
+| Custom agents | 135 | 0.1% |
+| Skills | 2.2k | 1.1% |
+| Messages | 2.1k | 1.0% |
+| Free space | 171.3k | 85.7% |
+
+### MCP Tools
+
+| Tool | Server | Tokens |
+|------|--------|--------|
+| mcp__fake15__tool_000 | fake15 | 155 |
+| mcp__fake15__tool_001 | fake15 | 155 |
+| mcp__fake15__tool_002 | fake15 | 155 |
+| mcp__fake15__tool_003 | fake15 | 155 |
+| mcp__fake15__tool_004 | fake15 | 155 |
+| mcp__fake15__tool_005 | fake15 | 155 |
+| mcp__fake15__tool_006 | fake15 | 155 |
+| mcp__fake15__tool_007 | fake15 | 155 |
+| mcp__fake15__tool_008 | fake15 | 155 |
+| mcp__fake15__tool_009 | fake15 | 155 |
+| mcp__fake15__tool_010 | fake15 | 155 |
+| mcp__fake15__tool_011 | fake15 | 155 |
+| mcp__fake15__tool_012 | fake15 | 155 |
+| mcp__fake15__tool_013 | fake15 | 155 |
+| mcp__fake15__tool_014 | fake15 | 155 |
